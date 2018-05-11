@@ -1,3 +1,12 @@
+# Distro KB
+
+| distro | link |
+| - | - |
+| Ubuntu | https://wiki.ubuntu.com/SecurityTeam/KnowledgeBase/SpectreAndMeltdown |
+| SUSE | https://www.suse.com/support/kb/doc/?id=7022512 |
+| RHEL | https://wiki.ubuntu.com/SecurityTeam/KnowledgeBase/SpectreAndMeltdown |
+
+
 # SMCCC v1.1 support
 
 | kernel | link |
