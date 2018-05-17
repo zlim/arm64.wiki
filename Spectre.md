@@ -4,7 +4,7 @@
 | - | - |
 | Ubuntu | https://wiki.ubuntu.com/SecurityTeam/KnowledgeBase/SpectreAndMeltdown |
 | SUSE | https://www.suse.com/support/kb/doc/?id=7022512 |
-| RHEL | https://wiki.ubuntu.com/SecurityTeam/KnowledgeBase/SpectreAndMeltdown |
+| RHEL | https://access.redhat.com/security/vulnerabilities/speculativeexecution |
 
 
 # SMCCC v1.1 support
