@@ -25,3 +25,7 @@
 | openSUSE stable (Tumbleweed) 4.16 | https://kernel.suse.com/cgit/kernel/commit/?h=stable&id=e301ef8189389349042709bff62dc7185e8ae02a |
 | SLE15 4.12 | https://kernel.suse.com/cgit/kernel/commit/?h=SLE15&id=027113dbf4608e2d8ef23335a17c9a994a0f9808 |
 | SLE12-SP3 4.4 | https://kernel.suse.com/cgit/kernel/commit/?h=SLE12-SP3&id=6ed5b978a288cba11c00d741a472e320bc4d2af6 |
+
+# Resources
+
+https://github.com/ARM-software/arm-trusted-firmware/wiki/Arm-Trusted-Firmware-Security-Advisory-TFV-6
