@@ -14,3 +14,5 @@
 | | |
 | Debian Unstable (Sid) | https://salsa.debian.org/kernel-team/linux/tree/sid |
 | Debian 9 (Stretch) | https://salsa.debian.org/kernel-team/linux/tree/stretch |
+| | |
+| Oracle Linux UEK | https://github.com/oracle/linux-uek |
