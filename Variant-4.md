@@ -9,4 +9,5 @@
 # Resources
 
 https://github.com/ARM-software/arm-trusted-firmware/wiki/Trusted-Firmware-A-Security-Advisory-TFV-7
+
 https://git.kernel.org/pub/scm/linux/kernel/git/arm64/linux.git/log/?h=ssbd
