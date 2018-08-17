@@ -11,6 +11,9 @@
 | kernel | link |
 | - | - |
 | mainline | https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=5d81f7dc9bca4f4963092433e27b508cbe524a32 |
+| stable 4.17 | https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git/commit/?id=abe6147b876a4215e8ec9f705334e5009619ae91 |
+| stable 4.14 | https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git/commit/?id=96fd60c8160c16dd16542efe4491f0d096d5c1b4 |
+| stable 4.9 | https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git/commit/?id=ba3fe91cba38aaf55c421fe1bae3240aecd34944 |
 | arm64 SSBD branch | https://git.kernel.org/pub/scm/linux/kernel/git/arm64/linux.git/log/?h=ssbd |
 | | |
 | Ubuntu 18.04 (Bionic) 4.15 |  |
