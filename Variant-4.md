@@ -16,7 +16,7 @@
 | stable 4.9 | https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git/commit/?id=ba3fe91cba38aaf55c421fe1bae3240aecd34944 |
 | arm64 SSBD branch | https://git.kernel.org/pub/scm/linux/kernel/git/arm64/linux.git/log/?h=ssbd |
 | | |
-| Ubuntu 18.04 (Bionic) 4.15 |  |
+| Ubuntu 18.04 (Bionic) 4.15 | http://kernel.ubuntu.com/git/ubuntu/ubuntu-bionic.git/commit/?h=master-next&id=d469d023c8839621a98c7413e60cf9ef57dd4353 |
 | Ubuntu 16.04 (Xenial) hwe-4.15 |  |
 | Ubuntu 16.04 (Xenial) hwe-4.13 |  |
 | | |
