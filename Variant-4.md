@@ -17,8 +17,7 @@
 | arm64 SSBD branch | https://git.kernel.org/pub/scm/linux/kernel/git/arm64/linux.git/log/?h=ssbd |
 | | |
 | Ubuntu 18.04 (Bionic) 4.15 | http://kernel.ubuntu.com/git/ubuntu/ubuntu-bionic.git/commit/?h=Ubuntu-4.15.0-35.38&id=d469d023c8839621a98c7413e60cf9ef57dd4353 |
-| Ubuntu 16.04 (Xenial) hwe-4.15 |  |
-| Ubuntu 16.04 (Xenial) hwe-4.13 |  |
+| Ubuntu 16.04 (Xenial) hwe-4.15 | http://kernel.ubuntu.com/git/ubuntu/ubuntu-xenial.git/commit/?h=Ubuntu-hwe-4.15.0-39.42_16.04.1&id=d469d023c8839621a98c7413e60cf9ef57dd4353 |
 | | |
 | openSUSE stable (Tumbleweed) 4.16 | https://kernel.suse.com/cgit/kernel/commit/?h=stable&id=7f39cb056826bb3f26163b107ee1c03987cc148e |
 | SLE15 4.12 | https://kernel.suse.com/cgit/kernel/commit/?h=SLE15&id=ec900a25038f0d14320ad519b5aad5bfef6668cc |
